@@ -1,0 +1,25 @@
+{
+  "name": "ugly-pets-api",
+  "version": "1.0.0",
+  "description": "Ugly Pets REST API (Koa + SQLite)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@koa/multer": "^4.0.0",
+    "@koa/router": "^15.7.1",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "koa": "^3.3.0",
+    "koa-bodyparser": "^4.4.1",
+    "multer": "^2.5.0"
+  }
+}
