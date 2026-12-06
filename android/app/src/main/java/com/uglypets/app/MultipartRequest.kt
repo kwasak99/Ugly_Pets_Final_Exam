@@ -67,4 +67,3 @@ class MultipartRequest(
 
     override fun deliverResponse(response: JSONObject) = listener.onResponse(response)
 }
-
