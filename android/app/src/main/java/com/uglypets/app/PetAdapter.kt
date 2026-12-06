@@ -6,7 +6,6 @@ import androidx.recyclerview.widget.RecyclerView
 import com.squareup.picasso.Picasso
 import com.uglypets.app.databinding.ItemPetBinding
 
-/** The feed list (P3) with a vote button on each entry (V1). */
 class PetAdapter(private val onVote: (Pet) -> Unit) : RecyclerView.Adapter<PetAdapter.Holder>() {
     private val items = mutableListOf<Pet>()
     private val voting = mutableSetOf<Int>()
@@ -19,7 +18,6 @@ class PetAdapter(private val onVote: (Pet) -> Unit) : RecyclerView.Adapter<PetAd
     }
 
 
-    /** V3: swap in the server's updated pet so the count changes without a refresh. */
     fun update(pet: Pet) {
         val index = items.indexOfFirst { it.id == pet.id }
         if (index >= 0) {

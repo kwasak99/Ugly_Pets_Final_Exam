@@ -5,7 +5,6 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.squareup.picasso.Picasso
 import com.uglypets.app.databinding.ItemLeaderBinding
-/** Ranked list: the server already sorted it (votes, then earlier upload), so rank = position. */
 class LeaderboardAdapter : RecyclerView.Adapter<LeaderboardAdapter.Holder>() {
     private val items = mutableListOf<Pet>()
 

@@ -15,7 +15,6 @@ class LoginActivity : AppCompatActivity() {
         session = Session(this)
 
 
-        // A3: stay signed in until the user signs out.
         if (session.isSignedIn) {
             openFeed()
             return

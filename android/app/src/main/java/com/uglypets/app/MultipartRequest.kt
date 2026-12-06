@@ -27,7 +27,6 @@ class MultipartRequest(
 
     init {
         setShouldCache(false)
-        // Never retry an upload automatically: a retry could create the pet twice.
         retryPolicy = DefaultRetryPolicy(30_000, 0, 1f)
     }
 

@@ -10,7 +10,6 @@ data class Pet(
     val voteCount: Int,
     val createdAt: String,
 ) {
-    /** Photos are served by the API itself, so the full URL starts with the base URL. */
     val fullImageUrl: String get() = ApiConfig.BASE_URL + imageUrl
 
     companion object {

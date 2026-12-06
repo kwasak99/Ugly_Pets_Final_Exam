@@ -26,7 +26,6 @@ class LeaderboardActivity : AppCompatActivity() {
     }
 
 
-    // L1: load current data every time the screen is opened.
     override fun onStart() {
         super.onStart()
         if (::binding.isInitialized) load()

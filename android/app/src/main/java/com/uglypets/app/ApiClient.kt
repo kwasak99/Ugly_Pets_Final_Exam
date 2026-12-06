@@ -15,14 +15,9 @@ import org.json.JSONException
 import org.json.JSONObject
 import java.util.concurrent.Executors
 
-/** What went wrong, in words fit to show the user (M5). */
 class ApiError(val message: String, val unauthorized: Boolean = false)
 
-/**
- * M3: all API calls. Volley runs the HTTP work on its own background threads and
- * delivers the callbacks on the main thread. Reading the chosen photo from disk is also
- * done on a background executor, never on the main thread.
- */
+
 object ApiClient {
     private const val MAX_PHOTO_BYTES = 5 * 1024 * 1024
     private const val NETWORK_ERROR = "Can't reach the server. Check your connection and try again."
@@ -72,7 +67,6 @@ object ApiClient {
             onOk(Pet.fromJson(json))
         }
 
-    /** Uploads a new pet. The photo is read and checked off the main thread first. */
     fun addPet(
         context: Context, name: String, photo: Uri,
         onOk: (Pet) -> Unit, onError: (ApiError) -> Unit,

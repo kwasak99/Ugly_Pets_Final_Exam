@@ -4,7 +4,6 @@ import android.app.Activity
 import android.content.Intent
 import android.widget.Toast
 
-/** True once the screen is gone; late network replies must not touch it (M5). */
 fun Activity.isGone(): Boolean = isFinishing || isDestroyed
 
 fun Activity.goToLogin(message: String? = null) {
@@ -17,10 +16,7 @@ fun Activity.goToLogin(message: String? = null) {
     finish()
 }
 
-/**
- * Shows an API error as a toast. An expired or rejected token sends the user back to
- * sign in. Returns the error message so a screen can also show it inline.
- */
+
 fun Activity.showApiError(error: ApiError): String {
     if (isGone()) return error.message
     if (error.unauthorized) {

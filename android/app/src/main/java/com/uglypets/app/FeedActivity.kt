@@ -33,7 +33,6 @@ class FeedActivity : AppCompatActivity() {
         binding.signOutButton.setOnClickListener { goToLogin() }
     }
 
-    // Reload every time the feed becomes visible, so a pet just added shows up.
     override fun onStart() {
         super.onStart()
         if (::binding.isInitialized) loadFeed()
